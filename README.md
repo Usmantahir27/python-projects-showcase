@@ -9,6 +9,7 @@ Each assignment is organized as a standalone project with its own README and dep
 - `assignments/data-analysis` — sample exploratory data analysis with pandas and matplotlib.
 - `assignments/web-scraper` — web scraping using requests and BeautifulSoup.
 - `assignments/ml-project` — a machine learning classification example using scikit-learn.
+- `assignments/real-assignments` — actual university assignment notebooks.
 
 ## Tech stack
 
