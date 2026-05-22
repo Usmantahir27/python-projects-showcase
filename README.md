@@ -7,6 +7,7 @@ This repository is a polished portfolio of university Python assignments designe
 Each assignment is organized as a standalone project with its own README and dependency list.
 
 - `assignments/data-analysis` — sample exploratory data analysis with pandas and matplotlib.
+- `assignments/data-analysis/ehu-projects` — imported EHU Practical Data Analysis coursework.
 - `assignments/web-scraper` — web scraping using requests and BeautifulSoup.
 - `assignments/ml-project` — a machine learning classification example using scikit-learn.
 - `assignments/real-assignments` — actual university assignment notebooks.
