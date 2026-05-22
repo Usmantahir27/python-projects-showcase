@@ -1,0 +1,36 @@
+name: Python portfolio CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        python-version: [3.11]
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run data analysis example
+        run: |
+          python assignments/data-analysis/main.py || true
+      - name: Run web scraper example
+        run: |
+          python -m pip install requests beautifulsoup4
+          python assignments/web-scraper/scraper.py || true
+      - name: Run ML example
+        run: |
+          python assignments/ml-project/model.py

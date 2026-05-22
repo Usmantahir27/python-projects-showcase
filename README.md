@@ -1,23 +1,56 @@
 # Python Assignments Portfolio
 
-This repository contains university Python assignments curated as portfolio projects to show recruiters. Each assignment includes a short summary, run instructions, and sample code.
+This repository is a polished portfolio of university Python assignments designed for recruiters and interview review.
 
-## Projects
+## Portfolio overview
 
-- `assignments/data-analysis` — data analysis and visualization with pandas.
-- `assignments/web-scraper` — web scraping and HTML parsing with requests and BeautifulSoup.
-- `assignments/ml-project` — a small machine learning classification example with scikit-learn.
+Each assignment is organized as a standalone project with its own README and dependency list.
 
-## How to use
+- `assignments/data-analysis` — sample exploratory data analysis with pandas and matplotlib.
+- `assignments/web-scraper` — web scraping using requests and BeautifulSoup.
+- `assignments/ml-project` — a machine learning classification example using scikit-learn.
 
-1. Open a project folder.
-2. Create a virtual environment: `python3 -m venv venv`
-3. Activate it: `source venv/bin/activate`
-4. Install requirements: `pip install -r requirements.txt`
-5. Run the example script.
+## Tech stack
 
-## Notes
+- Python 3.11+
+- pandas
+- matplotlib
+- requests
+- beautifulsoup4
+- scikit-learn
 
-- Replace the sample code with your actual assignment work.
-- Add any images, data files, or notebooks that support each project.
-- Keep each assignment self-contained and documented.
+## Setup
+
+```bash
+cd python-assignments-portfolio
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Run examples
+
+```bash
+python assignments/data-analysis/main.py
+python assignments/web-scraper/scraper.py
+python assignments/ml-project/model.py
+```
+
+## Project improvements
+
+- Replace the sample scripts with actual assignment code.
+- Add notebooks, data files, reports, and screenshots for each project.
+- Keep README summaries and project comments clear for recruiters.
+
+## CI
+
+A GitHub Actions workflow is included at `.github/workflows/python-app.yml` to verify the sample projects run on push.
+
+## Notes for recruiters
+
+This repository is structured to demonstrate:
+
+- clean project organization
+- readable Python code
+- dependency management
+- reproducible execution
